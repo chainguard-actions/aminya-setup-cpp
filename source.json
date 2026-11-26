@@ -1,6 +1,16 @@
 {
   "owner": "aminya",
   "repo": "setup-cpp",
-  "version": "",
-  "url": "https://github.com/aminya/setup-cpp"
+  "version": "v1.11.0",
+  "commit_sha": "3006fc52cbd7f8c3cfe211a20e77b9c096d0a010",
+  "url": "https://github.com/aminya/setup-cpp",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/aminya/setup-cpp/v1.11.0/sha256-b8ccbd50340e905c941983ac272a027cfb012a9d6c6a9dd2de2ab34474716512.tar.gz",
+    "sha256": "b8ccbd50340e905c941983ac272a027cfb012a9d6c6a9dd2de2ab34474716512",
+    "size_bytes": 2751264
+  }
 }
